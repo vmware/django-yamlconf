@@ -1,8 +1,9 @@
 # -*- coding: utf-8 -*-
-# Copyright © 2018-2025, Broadcom, Inc.  All rights reserved.
+# Copyright © 2026, Broadcom, Inc.  All rights reserved.
 # SPDX-License-Identifier: BSD-2-Clause
 
-Django<5
+Django<7
+django-debug-toolbar
 django-extensions
 django-yamlconf
 pycodestyle
